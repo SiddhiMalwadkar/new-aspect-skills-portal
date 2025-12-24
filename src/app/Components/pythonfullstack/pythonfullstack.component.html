@@ -1,0 +1,169 @@
+<section class="course-banner">
+  <h1>Python Full Stack – Advanced Diploma (4 Months)</h1>
+  <p>Master Python, Django/Flask, Front-End, Databases & Deployment for full stack web development.</p>
+
+  <button class="btn-download" onclick="window.open('/assets/pdfs/pythonfull_advance diploma.pdf')">
+    Download Syllabus
+  </button>
+
+ <button class="btn-enquire" (click)="showForm()">
+Enquire Now
+</button>
+
+</section>
+
+<section class="container mt-5">
+  <h2 class="section-title">Course Overview</h2>
+
+  <div class="content-box">
+    <p>
+      The <strong>Python Full Stack Advanced Diploma</strong> program trains students to build dynamic, database-driven
+      web applications using Python, Django/Flask, and full stack technologies. The course covers frontend, backend, and
+      database integration along with real-time development experience.
+    </p>
+
+    <p>
+      Students begin with Python fundamentals and progress to OOPs, modules, packages, database connectivity, Django/Flask MVC,
+      REST APIs, authentication, and deployment. Alongside backend, the course includes HTML, CSS, JavaScript, Bootstrap, and
+      React basics for UI development.
+    </p>
+
+    <p>
+      The program focuses on industry-based projects, Git version control, cloud deployment (AWS/Render/Heroku), and job-oriented
+      skills required for full stack developer roles.
+    </p>
+
+    <ul>
+      <li>Python Full Stack Developer</li>
+      <li>Backend Developer</li>
+      <li>Django/Flask Developer</li>
+      <li>Software Engineer</li>
+    </ul>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Key Highlights</h2>
+
+  <div class="row highlight-cards">
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Full Stack Skills</h5>
+        <p>Frontend + backend + database + REST APIs.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Django/Flask Frameworks</h5>
+        <p>Develop scalable web apps with authentication.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Real-Time Projects</h5>
+        <p>Hands-on industry project with deployment.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Duration & Fees</h2>
+
+  <table class="table table-bordered text-center fees-table">
+    <thead>
+      <tr>
+        <th>Program</th>
+        <th>Duration</th>
+        <th>Fees</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Python Full Stack – Advanced Diploma</td>
+        <td>4 Months</td>
+        <td>₹ 35,000 /-</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Certification & Placement</h2>
+
+  <div class="content-box">
+    <p>Students receive a professional certification after course completion.</p>
+    <p>Placement assistance includes:</p>
+    <ul>
+      <li>Resume & LinkedIn optimization</li>
+      <li>Mock interviews with Python/Django questions</li>
+      <li>Full stack project for portfolio</li>
+      <li>Job referrals & internship support</li>
+    </ul>
+  </div>
+</section>
+<section class="container my-5" \*ngIf="formVisible">
+  <h2 class="section-title">Enquiry Form</h2>
+
+  <form #enquiryForm="ngForm" (ngSubmit)="submitForm()" class="enquiry-form">
+
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" name="name"
+        [(ngModel)]="formData.name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="tel" class="form-control" name="mobile"
+        [(ngModel)]="formData.mobile" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" name="email"
+        [(ngModel)]="formData.email" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Course Interested In</label>
+      <select class="form-select" name="course"
+        [(ngModel)]="formData.course" required>
+
+        <option value="" disabled selected>Select a course</option>
+       <option>x-Pro-Full Stack Dev with AI</option>
+<option>testPro-Automation Testing<option>
+<option>Java Full Stack-Master Diploma(6 Months)<option>
+<option>.Net Full Stack-Master Diploma(6 Months)<option>
+<option>Software Testing-Master Diploma(6 Months)<option>
+<option>P-DAC-Master Diploma(6 Months)<option>
+<option>Python Full Stack-Advanced Diploma(4 Months)<option>
+<option>Java Full Stack-Advanced Diploma(4 Months)<option>
+<option>Dot Net Full Stack-Advanced Diploma(4 Months)<option>
+<option>UI/UX Design-Diploma(2 Months)<option>
+<option>Data Science-Diploma(2 Months)<option>
+<option>PHP-Diploma(2 Months)<option>
+<option>Salesforce(2 Months)<option>
+<option>C/C++-Short Term Courses<option>
+<option>Core Java-Short Term Courses<option>
+<option>HTML/CSS/Bootstrap-Short Term Courses<option>
+<option>Angular/React-Short Term Courses<option>
+<option>PowerBI-Short Term Courses<option>
+      </select>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-primary px-4" [disabled]="!enquiryForm.valid">
+        Submit Enquiry
+      </button>
+    </div>
+  </form>
+
+  <div *ngIf="formSubmitted" class="alert alert-success mt-3 text-center">
+    Thank you! Our team will contact you shortly.
+  </div>
+</section>

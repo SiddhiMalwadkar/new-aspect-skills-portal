@@ -1,0 +1,169 @@
+<section class="course-banner">
+  <h1>testPro — Automation Testing (100% Job Assurance)</h1>
+  <p>Learn Automation Testing with Selenium, API Testing & CI/CD and get 100% placement assistance.</p>
+
+  <button class="btn-download" onclick="window.open('/assets/pdfs/testPro-Automation Testing.pdf')">
+    Download Syllabus
+  </button>
+
+   <button class="btn-enquire" (click)="showForm()">
+  Enquire Now
+</button>
+</section>
+
+<section class="container mt-5">
+  <h2 class="section-title">Program Overview</h2>
+
+  <div class="content-box">
+    <p>
+      <strong>testPro — Automation Testing</strong> is a 100% Job Assurance Program designed for students & 
+      working professionals who want to build a strong career in Quality Assurance and Automation Testing.
+    </p>
+
+    <p>
+      The program focuses on a real-time automation curriculum: Selenium WebDriver, TestNG, API Testing, Postman, 
+      JMeter, CI/CD with Jenkins, GitHub, Agile Testing and defect tracking tools like JIRA.
+    </p>
+
+    <p>
+      Students will work on real websites and applications, create automation frameworks, learn reporting tools, 
+      and get placement support until employment.
+    </p>
+
+    <ul>
+      <li>Automation Test Engineer</li>
+      <li>SDET (Software Development in Test)</li>
+      <li>QA Automation Engineer</li>
+      <li>Manual + Automation Testing roles</li>
+    </ul>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Key Highlights</h2>
+
+  <div class="row highlight-cards">
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Selenium & TestNG Automation</h5>
+        <p>Learn scripting, automation frameworks & reporting.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>API & Performance Testing</h5>
+        <p>Postman, REST Assured & JMeter hands-on projects.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>100% Job Assurance</h5>
+        <p>Unlimited interview calls until placement.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Duration & Fees</h2>
+
+  <table class="table table-bordered text-center fees-table">
+    <thead>
+      <tr>
+        <th>Program</th>
+        <th>Duration</th>
+        <th>Fees</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>testPro — Automation Testing</td>
+        <td>4 Months</td>
+        <td>₹ 35,000 /-</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Placement & Certification</h2>
+
+  <div class="content-box">
+    <p>
+      testPro offers guaranteed placement assistance with dedicated guidance and mock interview sessions.
+    </p>
+    <p>Placement support includes:</p>
+
+    <ul>
+      <li>Mock Interviews & HR Rounds</li>
+      <li>Resume + LinkedIn Optimization</li>
+      <li>Automation Projects for Portfolio</li>
+      <li>Unlimited Job Calls until Placement</li>
+    </ul>
+  </div>
+</section>
+<section class="container my-5" *ngIf="formVisible">
+  <h2 class="section-title">Enquiry Form</h2>
+
+  <form #enquiryForm="ngForm" (ngSubmit)="submitForm()" class="enquiry-form">
+
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" name="name"
+        [(ngModel)]="formData.name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="tel" class="form-control" name="mobile"
+        [(ngModel)]="formData.mobile" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" name="email"
+        [(ngModel)]="formData.email" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Course Interested In</label>
+      <select class="form-select" name="course"
+        [(ngModel)]="formData.course" required>
+
+         <option>x-Pro-Full Stack Dev with AI</option>
+        <option>testPro-Automation Testing<option>
+        <option>Java Full Stack-Master Diploma(6 Months)<option>
+        <option>.Net Full Stack-Master Diploma(6 Months)<option>
+        <option>Software Testing-Master Diploma(6 Months)<option>
+        <option>P-DAC-Master Diploma(6 Months)<option>
+        <option>Python Full Stack-Advanced Diploma(4 Months)<option>
+        <option>Java Full Stack-Advanced Diploma(4 Months)<option>
+        <option>Dot Net Full Stack-Advanced Diploma(4 Months)<option>
+        <option>UI/UX Design-Diploma(2 Months)<option>
+        <option>Data Science-Diploma(2 Months)<option>
+        <option>PHP-Diploma(2 Months)<option>
+        <option>Salesforce(2 Months)<option>
+        <option>C/C++-Short Term Courses<option>
+        <option>Core Java-Short Term Courses<option>
+        <option>HTML/CSS/Bootstrap-Short Term Courses<option>
+        <option>Angular/React-Short Term Courses<option>
+        <option>PowerBI-Short Term Courses<option>  
+
+      </select>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-primary px-4" [disabled]="!enquiryForm.valid">
+        Submit Enquiry
+      </button>
+    </div>
+  </form>
+
+  <div *ngIf="formSubmitted" class="alert alert-success mt-3 text-center">
+    Thank you! Our team will contact you shortly.
+  </div>
+</section>

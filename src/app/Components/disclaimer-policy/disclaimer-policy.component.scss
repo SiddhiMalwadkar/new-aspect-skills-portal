@@ -1,0 +1,56 @@
+/* Page container spacing */
+.container {
+  max-width: 900px;
+}
+
+/* Main heading */
+h2 {
+  color: #1f2937;          /* professional dark */
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Sub-headings */
+h5 {
+  color: #111827;
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+/* Paragraph text */
+p {
+  font-size: 14.8px;
+  line-height: 1.7;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+/* List styling */
+ul {
+  padding-left: 20px;
+  margin-top: 8px;
+}
+
+ul li {
+  font-size: 14.5px;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+/* Strong text */
+strong {
+  color: #111827;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,164 @@
+<section class="course-banner">
+  <h1>UI/UX Design Diploma (2 Months)</h1>
+  <p>Learn design thinking, wireframes, prototyping & tools to create real-world UI/UX projects.</p>
+
+  <button class="btn-download" onclick="window.open('/assets/pdfs/uiux.pdf')">
+    Download Syllabus
+  </button>
+
+ <button class="btn-enquire" (click)="showForm()">
+Enquire Now
+</button>
+
+</section>
+
+<section class="container mt-5">
+  <h2 class="section-title">Course Overview</h2>
+
+  <div class="content-box">
+    <p>
+      The <strong>UI/UX Design Diploma Program</strong> is a practical and creative course focused on user-centered design concepts and real-world prototyping techniques. It teaches students how to transform ideas into intuitive, user-friendly digital interfaces.
+    </p>
+
+    <p>
+      The course covers design principles, color theory, typography, layout, user journey mapping, usability testing, and UI tool mastery. Students learn using Figma, Canva, Adobe XD, and similar platforms to create mobile app and website interfaces.
+    </p>
+
+    <p>
+      The program emphasizes hands-on assignments where students design wireframes, mockups, and prototypes based on industry-like requirements.
+    </p>
+
+    <ul>
+      <li>UI/UX Designer</li>
+      <li>Product Designer</li>
+      <li>Web & Mobile UI Developer</li>
+      <li>Graphic Designer & Creative Executive</li>
+    </ul>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Key Highlights</h2>
+
+  <div class="row highlight-cards">
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Design Thinking</h5>
+        <p>Learn user-centered design process from research to prototype.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Hands-On Tools</h5>
+        <p>Figma, Adobe XD, Canva & interactive prototyping tools.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Portfolio Projects</h5>
+        <p>Design website UI & mobile app interfaces from scratch.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Duration & Fees</h2>
+
+  <table class="table table-bordered text-center fees-table">
+    <thead>
+      <tr>
+        <th>Program</th>
+        <th>Duration</th>
+        <th>Fees</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>UI/UX Design Diploma</td>
+        <td>2 Months</td>
+        <td>₹ 15,000 /-</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Certification & Placement</h2>
+
+  <div class="content-box">
+    <p>Students receive an industry-recognized certificate upon completion.</p>
+    <p>Placement support includes:</p>
+    <ul>
+      <li>Portfolio creation</li>
+      <li>Mock interviews & design assignments</li>
+      <li>Resume building</li>
+      <li>Job referrals</li>
+    </ul>
+  </div>
+</section>
+<section class="container my-5" \*ngIf="formVisible">
+  <h2 class="section-title">Enquiry Form</h2>
+
+  <form #enquiryForm="ngForm" (ngSubmit)="submitForm()" class="enquiry-form">
+
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" name="name"
+        [(ngModel)]="formData.name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="tel" class="form-control" name="mobile"
+        [(ngModel)]="formData.mobile" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" name="email"
+        [(ngModel)]="formData.email" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Course Interested In</label>
+      <select class="form-select" name="course"
+        [(ngModel)]="formData.course" required>
+
+        <option value="" disabled selected>Select a course</option>
+       <option>x-Pro-Full Stack Dev with AI</option>
+<option>testPro-Automation Testing<option>
+<option>Java Full Stack-Master Diploma(6 Months)<option>
+<option>.Net Full Stack-Master Diploma(6 Months)<option>
+<option>Software Testing-Master Diploma(6 Months)<option>
+<option>P-DAC-Master Diploma(6 Months)<option>
+<option>Python Full Stack-Advanced Diploma(4 Months)<option>
+<option>Java Full Stack-Advanced Diploma(4 Months)<option>
+<option>Dot Net Full Stack-Advanced Diploma(4 Months)<option>
+<option>UI/UX Design-Diploma(2 Months)<option>
+<option>Data Science-Diploma(2 Months)<option>
+<option>PHP-Diploma(2 Months)<option>
+<option>Salesforce(2 Months)<option>
+<option>C/C++-Short Term Courses<option>
+<option>Core Java-Short Term Courses<option>
+<option>HTML/CSS/Bootstrap-Short Term Courses<option>
+<option>Angular/React-Short Term Courses<option>
+<option>PowerBI-Short Term Courses<option>
+      </select>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-primary px-4" [disabled]="!enquiryForm.valid">
+        Submit Enquiry
+      </button>
+    </div>
+  </form>
+
+  <div *ngIf="formSubmitted" class="alert alert-success mt-3 text-center">
+    Thank you! Our team will contact you shortly.
+  </div>
+</section>

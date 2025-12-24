@@ -1,0 +1,48 @@
+<section class="placements-wrapper py-5">
+
+  <!-- Page Heading -->
+  <div class="text-center mb-4">
+    <h2 class="fw-bold text-primary">Placements</h2>
+    <p class="text-muted">
+      Career-focused placement support designed to make students job-ready
+    </p>
+  </div>
+
+  <!-- Tabs -->
+  <div class="d-flex justify-content-center mb-5">
+    <ul class="nav nav-pills placements-tabs shadow-sm">
+      <li class="nav-item">
+        <a
+          class="nav-link"
+          routerLink="overview"
+          routerLinkActive="active">
+          Overview
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a
+          class="nav-link"
+          routerLink="fec"
+          routerLinkActive="active">
+          Fresher Employment Center
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a
+          class="nav-link"
+          routerLink="our-clients"
+          routerLinkActive="active">
+          Our Clients
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Content Area -->
+  <div class="placements-content container">
+    <router-outlet></router-outlet>
+  </div>
+
+</section>

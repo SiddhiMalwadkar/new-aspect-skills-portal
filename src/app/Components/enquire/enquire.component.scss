@@ -1,0 +1,70 @@
+$primary: #0b2c4d;
+$light-bg: #f5f7fa;
+
+/* HERO SECTION */
+.enquire-hero {
+  background: linear-gradient(135deg, $primary, #143e66);
+  color: #ffffff;
+
+  h1 {
+    font-size: 2.6rem;
+  }
+
+  p {
+    max-width: 720px;
+    margin: auto;
+    opacity: 0.9;
+  }
+}
+
+/* FORM SECTION */
+.enquire-form-section {
+  background: $light-bg;
+}
+
+.enquire-card {
+  border-radius: 12px;
+  border: none;
+
+  .form-label {
+    font-weight: 500;
+  }
+
+  .form-control,
+  .form-select {
+    padding: 10px 12px;
+    border-radius: 6px;
+  }
+
+  .btn-warning {
+    background-color: #f4b400;
+    border: none;
+
+    &:hover {
+      background-color: darken(#f4b400, 8%);
+    }
+  }
+}
+
+/* SUCCESS ALERT */
+.alert-success {
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+/* TRUST SECTION */
+.enquire-trust {
+  background: #ffffff;
+
+  p {
+    color: $primary;
+    margin-bottom: 0;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .enquire-hero h1 {
+    font-size: 2rem;
+  }
+}

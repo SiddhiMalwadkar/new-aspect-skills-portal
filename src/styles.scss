@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+/* DARK MODE */
+.dark-theme {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.dark-theme .navbar {
+  background-color: #0b2a4a !important;
+}
+
+.dark-theme .top-header {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.dark-theme .service-content,
+.dark-theme .content-box,
+.dark-theme .card {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}

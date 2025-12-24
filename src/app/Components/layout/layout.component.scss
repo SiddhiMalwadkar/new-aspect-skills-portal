@@ -1,0 +1,95 @@
+/* RESET */
+:host {
+  display: block;
+}
+
+/* HEADER WRAPPER */
+.header-banner-wrapper {
+  position: relative;
+  z-index: 1000;
+  background-color: #003366;
+}
+
+/* TOP HEADER */
+.top-header {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 30px;
+  font-size: 14px;
+  z-index: 1200;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #003366;
+  padding: 0;
+  margin: 0;
+  z-index: 1100;
+}
+
+/* NAV LINKS */
+.nav-link {
+  cursor: pointer;
+}
+
+/* LINKEDIN ICON */
+.linkedin-nav-icon {
+  font-size: 30px;
+  color: #0a66c2;
+  transition: transform 0.3s ease;
+}
+
+.linkedin-nav-icon:hover {
+  transform: scale(1.15);
+}
+
+/* DROPDOWN FIXES */
+.navbar,
+.navbar-collapse {
+  overflow: visible !important;
+}
+
+/* MEGA DROPDOWN */
+.mega-dropdown {
+  width: 100%;
+  left: 0;
+  right: 0;
+  border: none;
+  border-radius: 0 0 14px 14px;
+  background: #ffffff;
+  z-index: 1300;
+}
+
+/* MEGA TITLES */
+.mega-title {
+  font-weight: 700;
+  color: #003366;
+  border-bottom: 2px solid #0d6efd;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+/* MEGA LINKS */
+.mega-link {
+  display: block;
+  padding: 8px 12px;
+  color: #003366;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.mega-link:hover {
+  background-color: #e9f1ff;
+  color: #0d6efd;
+  padding-left: 18px;
+}
+
+/* NORMAL DROPDOWN */
+.dropdown-menu {
+  z-index: 1300;
+}
+
+/* IMPORTANT: DO NOT STYLE router-outlet */

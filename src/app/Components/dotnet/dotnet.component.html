@@ -1,0 +1,164 @@
+<section class="course-banner">
+  <h1>.NET Full Stack Advanced Diploma (4 Months)</h1>
+  <p>Learn ASP.NET, MVC, C#, SQL, Web API & Cloud Deployment to become a full stack developer.</p>
+
+  <button class="btn-download" onclick="window.open('/assets/pdfs/Dot Net Full Stack_master diploma.pdf')">
+    Download Syllabus
+  </button>
+<button class="btn-enquire" (click)="showForm()">
+Enquire Now
+</button>
+
+</section>
+
+<section class="container mt-5">
+  <h2 class="section-title">Course Overview</h2>
+
+  <div class="content-box">
+    <p>
+      The <strong>.NET Full Stack Advanced Diploma Program</strong> is designed to train students in developing end-to-end scalable web applications using Microsoft’s .NET ecosystem. The program covers frontend, backend, database, and deployment skills.
+    </p>
+
+    <p>
+      Students will learn C#, ASP.NET MVC/Core, Entity Framework, LINQ, SQL Server, REST APIs, authentication, and cloud deployment. For the frontend, you will build interactive UIs using HTML, CSS, JavaScript, Bootstrap, and Angular basics.
+    </p>
+
+    <p>
+      The course emphasizes practical project development and prepares candidates for full stack development roles in enterprise environments.
+    </p>
+
+    <ul>
+      <li>.NET Full Stack Developer</li>
+      <li>Software Developer</li>
+      <li>Backend Developer</li>
+      <li>Web Application Developer</li>
+    </ul>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Key Highlights</h2>
+
+  <div class="row highlight-cards">
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>ASP.NET Core & MVC</h5>
+        <p>Develop scalable, secure, and enterprise-grade web applications.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Database & Entity Framework</h5>
+        <p>Master SQL Server, stored procedures & ORM using EF Core.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>API & Cloud Deployment</h5>
+        <p>REST API development with cloud hosting (Azure/Cloud).</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Duration & Fees</h2>
+
+  <table class="table table-bordered text-center fees-table">
+    <thead>
+      <tr>
+        <th>Program</th>
+        <th>Duration</th>
+        <th>Fees</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>.NET Full Stack Advanced Diploma</td>
+        <td>4 Months</td>
+        <td>₹ 30,000 /-</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Certification & Placement</h2>
+
+  <div class="content-box">
+    <p>Students receive a professional certification recognized by industry.</p>
+
+    <p>Placement Support Includes:</p>
+    <ul>
+      <li>Resume & GitHub portfolio setup</li>
+      <li>Mock interviews & coding test support</li>
+      <li>Live project for portfolio</li>
+      <li>Job referrals & internship assistance</li>
+    </ul>
+  </div>
+</section>
+<section class="container my-5" \*ngIf="formVisible">
+  <h2 class="section-title">Enquiry Form</h2>
+
+  <form #enquiryForm="ngForm" (ngSubmit)="submitForm()" class="enquiry-form">
+
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" name="name"
+        [(ngModel)]="formData.name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="tel" class="form-control" name="mobile"
+        [(ngModel)]="formData.mobile" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" name="email"
+        [(ngModel)]="formData.email" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Course Interested In</label>
+      <select class="form-select" name="course"
+        [(ngModel)]="formData.course" required>
+
+        <option value="" disabled selected>Select a course</option>
+       <option>x-Pro-Full Stack Dev with AI</option>
+<option>testPro-Automation Testing<option>
+<option>Java Full Stack-Master Diploma(6 Months)<option>
+<option>.Net Full Stack-Master Diploma(6 Months)<option>
+<option>Software Testing-Master Diploma(6 Months)<option>
+<option>P-DAC-Master Diploma(6 Months)<option>
+<option>Python Full Stack-Advanced Diploma(4 Months)<option>
+<option>Java Full Stack-Advanced Diploma(4 Months)<option>
+<option>Dot Net Full Stack-Advanced Diploma(4 Months)<option>
+<option>UI/UX Design-Diploma(2 Months)<option>
+<option>Data Science-Diploma(2 Months)<option>
+<option>PHP-Diploma(2 Months)<option>
+<option>Salesforce(2 Months)<option>
+<option>C/C++-Short Term Courses<option>
+<option>Core Java-Short Term Courses<option>
+<option>HTML/CSS/Bootstrap-Short Term Courses<option>
+<option>Angular/React-Short Term Courses<option>
+<option>PowerBI-Short Term Courses<option>
+      </select>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-primary px-4" [disabled]="!enquiryForm.valid">
+        Submit Enquiry
+      </button>
+    </div>
+  </form>
+
+  <div *ngIf="formSubmitted" class="alert alert-success mt-3 text-center">
+    Thank you! Our team will contact you shortly.
+  </div>
+</section>

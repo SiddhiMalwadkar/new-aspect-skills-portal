@@ -1,0 +1,168 @@
+<section class="course-banner">
+  <h1>PHP Development Diploma (2 Months)</h1>
+  <p>Learn backend development, MySQL database connectivity & dynamic web applications using PHP.</p>
+
+  <button class="btn-download" onclick="window.open('/assets/pdfs/php.pdf')">
+    Download Syllabus
+  </button>
+
+<button class="btn-enquire" (click)="showForm()">
+Enquire Now
+</button>
+
+</section>
+
+<section class="container mt-5">
+  <h2 class="section-title">Course Overview</h2>
+
+  <div class="content-box">
+    <p>
+      The <strong>PHP Development Diploma Program</strong> is designed to teach students how to build dynamic,
+      database-driven websites and backend systems using PHP and MySQL. This course helps students understand
+      server-side programming fundamentals and full-stack web workflows.
+    </p>
+
+    <p>
+      You will learn PHP syntax, forms handling, sessions, cookies, authentication, CRUD operations, and REST API integration.
+      Additionally, you will work with MySQL databases, HTML/CSS basics, and basic JavaScript validation for complete web applications.
+    </p>
+
+    <p>
+      This program emphasizes hands-on assignments & mini projects where students create real websites such as login systems,
+      admin dashboards, and eCommerce modules.
+    </p>
+
+    <ul>
+      <li>PHP Developer</li>
+      <li>Web Developer</li>
+      <li>Backend Developer</li>
+      <li>Full Stack Intern (PHP + MySQL)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Key Highlights</h2>
+
+  <div class="row highlight-cards">
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Live Database Projects</h5>
+        <p>Hands-on experience with MySQL & CRUD operations.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Authentication & Sessions</h5>
+        <p>Build secure login systems & role-based dashboards.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Mini & Major Projects</h5>
+        <p>Work on dynamic websites such as e-commerce & CMS.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Duration & Fees</h2>
+
+  <table class="table table-bordered text-center fees-table">
+    <thead>
+      <tr>
+        <th>Program</th>
+        <th>Duration</th>
+        <th>Fees</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>PHP Development Diploma</td>
+        <td>2 Months</td>
+        <td>₹ 14,000 /-</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Certification & Placement</h2>
+
+  <div class="content-box">
+    <p>Students will receive an industry-recognized certificate upon completion.</p>
+    <p>Placement support includes:</p>
+    <ul>
+      <li>Resume & portfolio building</li>
+      <li>Mock interviews</li>
+      <li>Job referrals</li>
+      <li>Database-backed project for portfolio</li>
+    </ul>
+  </div>
+</section>
+<section class="container my-5" \*ngIf="formVisible">
+  <h2 class="section-title">Enquiry Form</h2>
+
+  <form #enquiryForm="ngForm" (ngSubmit)="submitForm()" class="enquiry-form">
+
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" name="name"
+        [(ngModel)]="formData.name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="tel" class="form-control" name="mobile"
+        [(ngModel)]="formData.mobile" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" name="email"
+        [(ngModel)]="formData.email" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Course Interested In</label>
+      <select class="form-select" name="course"
+        [(ngModel)]="formData.course" required>
+
+        <option value="" disabled selected>Select a course</option>
+       <option>x-Pro-Full Stack Dev with AI</option>
+<option>testPro-Automation Testing<option>
+<option>Java Full Stack-Master Diploma(6 Months)<option>
+<option>.Net Full Stack-Master Diploma(6 Months)<option>
+<option>Software Testing-Master Diploma(6 Months)<option>
+<option>P-DAC-Master Diploma(6 Months)<option>
+<option>Python Full Stack-Advanced Diploma(4 Months)<option>
+<option>Java Full Stack-Advanced Diploma(4 Months)<option>
+<option>Dot Net Full Stack-Advanced Diploma(4 Months)<option>
+<option>UI/UX Design-Diploma(2 Months)<option>
+<option>Data Science-Diploma(2 Months)<option>
+<option>PHP-Diploma(2 Months)<option>
+<option>Salesforce(2 Months)<option>
+<option>C/C++-Short Term Courses<option>
+<option>Core Java-Short Term Courses<option>
+<option>HTML/CSS/Bootstrap-Short Term Courses<option>
+<option>Angular/React-Short Term Courses<option>
+<option>PowerBI-Short Term Courses<option>
+      </select>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-primary px-4" [disabled]="!enquiryForm.valid">
+        Submit Enquiry
+      </button>
+    </div>
+  </form>
+
+  <div *ngIf="formSubmitted" class="alert alert-success mt-3 text-center">
+    Thank you! Our team will contact you shortly.
+  </div>
+</section>

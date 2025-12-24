@@ -1,0 +1,158 @@
+<section class="course-banner text-center">
+  <div class="banner-content">
+    <h1>Microsoft Power BI Professional Certification</h1>
+    <p>Master Business Intelligence, Reporting, Data Modeling & Visualization</p>
+
+   <button class="btn-download" onclick="window.open('/assets/pdfs/angular-react-syllabus.pdf.pdf')">
+    Download Syllabus
+  </button>
+
+
+ <button class="btn-enquire" (click)="showForm()">
+Enquire Now
+</button>
+
+</div>
+</section>
+
+
+<section class="course-section container">
+
+  <h2 class="section-title">Course Overview</h2>
+  <div class="content-box">
+    <p>
+      The <strong>Power BI Professional Certification</strong> trains learners to transform raw business data into
+      meaningful insights through visually rich and interactive dashboards. The course covers the foundations of
+      data import, cleaning, modeling, and visualization using Microsoft Power BI Desktop and Power BI Service.
+    </p>
+
+    <p>
+      You will learn to use DAX (Data Analysis Expressions), Power Query (M Language), relationships, and advanced 
+      data modeling techniques while working on real-time datasets. Through hands-on practice, students create
+      dynamic reports suitable for business stakeholders, leadership teams, and data analysts.
+    </p>
+
+    <p>
+      This certification prepares learners for roles such as:
+    </p>
+
+    <ul>
+      <li>Power BI Developer</li>
+      <li>BI Analyst / Reporting Analyst</li>
+      <li>Data Visualization Specialist</li>
+      <li>Business Analyst</li>
+    </ul>
+
+    <p>
+      With 100% placement support, mock interviews, and resume building—students gain confidence to secure 
+      data-driven roles across industries including IT, Finance, Healthcare, Retail, HR & Supply Chain.
+    </p>
+  </div>
+
+
+  <h2 class="section-title">Course Duration & Fees</h2>
+  <table class="table duration-table">
+    <tr>
+      <th>Training Mode</th>
+      <th>Duration</th>
+      <th>Fees</th>
+    </tr>
+    <tr>
+      <td>Classroom Training</td>
+      <td>6 Weeks</td>
+      <td>₹ 15,000</td>
+    </tr>
+    <tr>
+      <td>Online Training</td>
+      <td>6 Weeks</td>
+      <td>₹ 12,000</td>
+    </tr>
+  </table>
+
+
+  <h2 class="section-title">Tools & Technologies Covered</h2>
+  <ul class="tools-list">
+    <li>Power BI Desktop</li>
+    <li>Power BI Service</li>
+    <li>DAX</li>
+    <li>Power Query</li>
+    <li>Excel Integration</li>
+    <li>SQL Basics</li>
+    <li>Power BI Mobile</li>
+    <li>Cloud Publishing</li>
+  </ul>
+
+
+  <h2 class="section-title">Why Choose Aspect Skills?</h2>
+  <div class="content-box">
+    <ul>
+      <li>Certified Trainers with Industry Experience</li>
+      <li>Live Business Dashboards & Real Dataset Projects</li>
+      <li>Mock Interviews & Resume Workshops</li>
+      <li>100% Placement Assistance</li>
+      <li>Hands-on Labs & Assignments</li>
+    </ul>
+  </div>
+
+</section>
+<section class="container my-5" \*ngIf="formVisible">
+  <h2 class="section-title">Enquiry Form</h2>
+
+  <form #enquiryForm="ngForm" (ngSubmit)="submitForm()" class="enquiry-form">
+
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" name="name"
+        [(ngModel)]="formData.name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="tel" class="form-control" name="mobile"
+        [(ngModel)]="formData.mobile" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" name="email"
+        [(ngModel)]="formData.email" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Course Interested In</label>
+      <select class="form-select" name="course"
+        [(ngModel)]="formData.course" required>
+
+        <option value="" disabled selected>Select a course</option>
+       <option>x-Pro-Full Stack Dev with AI</option>
+<option>testPro-Automation Testing<option>
+<option>Java Full Stack-Master Diploma(6 Months)<option>
+<option>.Net Full Stack-Master Diploma(6 Months)<option>
+<option>Software Testing-Master Diploma(6 Months)<option>
+<option>P-DAC-Master Diploma(6 Months)<option>
+<option>Python Full Stack-Advanced Diploma(4 Months)<option>
+<option>Java Full Stack-Advanced Diploma(4 Months)<option>
+<option>Dot Net Full Stack-Advanced Diploma(4 Months)<option>
+<option>UI/UX Design-Diploma(2 Months)<option>
+<option>Data Science-Diploma(2 Months)<option>
+<option>PHP-Diploma(2 Months)<option>
+<option>Salesforce(2 Months)<option>
+<option>C/C++-Short Term Courses<option>
+<option>Core Java-Short Term Courses<option>
+<option>HTML/CSS/Bootstrap-Short Term Courses<option>
+<option>Angular/React-Short Term Courses<option>
+<option>PowerBI-Short Term Courses<option>
+      </select>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-primary px-4" [disabled]="!enquiryForm.valid">
+        Submit Enquiry
+      </button>
+    </div>
+  </form>
+
+  <div *ngIf="formSubmitted" class="alert alert-success mt-3 text-center">
+    Thank you! Our team will contact you shortly.
+  </div>
+</section>

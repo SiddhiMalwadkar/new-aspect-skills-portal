@@ -1,0 +1,531 @@
+<section class="container my-5">
+
+  <h2 class="text-center fw-bold mb-4">Services</h2>
+
+  <!-- TABS -->
+  <ul class="nav nav-pills justify-content-center service-tabs mb-5">
+    <li class="nav-item" *ngFor="let tab of tabs">
+      <button
+        class="nav-link"
+        [class.active]="activeTab === tab.key"
+        (click)="setTab(tab.key)">
+        {{ tab.label }}
+      </button>
+    </li>
+  </ul>
+
+  <!-- TAB CONTENT -->
+  <div class="service-content text-center">
+
+   <div *ngIf="activeTab === 'college'">
+
+  <!-- Heading -->
+  <div class="college-header text-center">
+    <h3 class="fw-bold text-primary">Technology Training for Colleges</h3>
+    <p class="text-muted">
+      Industry-aligned skill development programs designed to bridge the gap between academics and employment.
+    </p>
+  </div>
+
+  <!-- Description -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10 college-description">
+      <p>
+        Our <strong>Institutional Training Division</strong> delivers skill-based training in both
+        <strong>technical and soft skills</strong> to colleges and universities across India.
+      </p>
+      <p>
+        We partner with academic institutions to ensure students gain
+        <strong>real-world exposure, hands-on experience, and job-ready skills</strong>
+        aligned with current industry demands.
+      </p>
+      <p>
+        Through strong industry connections, we enhance
+        <strong>student employability</strong> via placement-oriented training and career readiness programs.
+      </p>
+    </div>
+  </div>
+
+  <!-- Key Programs -->
+  <h5 class="fw-bold text-center text-primary mt-4 mb-3">
+    Our Key Programs for Colleges
+  </h5>
+
+  <div class="row g-4">
+
+    <div class="col-md-4" *ngFor="let item of [
+      { icon:'🚀', title:'Emerging IT Skills Training', desc:'Focused training in emerging technologies to ensure students are industry-ready.' },
+      { icon:'🗣', title:'Soft Skills & Personality Development', desc:'Communication skills, interview techniques, aptitude training and personality development.' },
+      { icon:'🎯', title:'Campus Placement Support', desc:'Placement services across India through partnerships with leading companies.' },
+      { icon:'🏢', title:'On-Campus Recruitment', desc:'End-to-end support for campus hiring with reputed organizations.' },
+      { icon:'🧩', title:'Customized Training Modules', desc:'Tailor-made programs aligned to company-specific job roles.' },
+      { icon:'👨‍💼', title:'Industry Expert Sessions', desc:'Live expert sessions offering insights into corporate culture.' }
+    ]">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">{{ item.icon }} {{ item.title }}</h6>
+          <p class="text-muted mb-0">{{ item.desc }}</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+    <div *ngIf="activeTab === 'corporate'">
+       <!-- Heading -->
+  <div class="college-header text-center">
+    <h3 class="fw-bold text-primary">Corporate Training Solutions</h3>
+    <p class="text-muted">
+      Building future-ready workforces through industry-aligned corporate upskilling.
+    </p>
+  </div>
+
+  <!-- Description -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10 college-description">
+      <p>
+        Our <strong>Corporate Training solutions</strong> help organizations build a workforce
+        prepared for today’s fast-evolving technology landscape. We enhance
+        <strong>technical expertise, leadership capabilities, and professional effectiveness</strong>
+        across teams.
+      </p>
+      <p>
+        We work closely with organizations to identify
+        <strong>business objectives, skill gaps, and performance needs</strong>.
+        This allows us to deliver customized training programs aligned with company goals.
+      </p>
+      <p>
+        Along with technical excellence, our programs focus on
+        <strong>soft skills, communication, leadership, and teamwork</strong>
+        to ensure holistic employee growth and long-term success.
+      </p>
+    </div>
+  </div>
+
+  <!-- Key Programs -->
+  <h5 class="fw-bold text-center text-primary mt-4 mb-3">
+    Corporate Training – Key Programs
+  </h5>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🚀 Full Stack & Enterprise Development</h6>
+          <p class="text-muted mb-0">
+            Hands-on training in modern frontend and backend technologies to build
+            scalable, enterprise-grade applications.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">☁ Cloud Computing & DevOps</h6>
+          <p class="text-muted mb-0">
+            Structured programs covering cloud platforms, CI/CD pipelines,
+            infrastructure automation, and deployment best practices.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">📊 AI, Data Analytics & BI</h6>
+          <p class="text-muted mb-0">
+            Data-driven training in AI, analytics, predictive modeling,
+            and business intelligence for smarter decision-making.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">👨‍💼 Leadership & Professional Skills</h6>
+          <p class="text-muted mb-0">
+            Programs designed to enhance leadership, communication,
+            teamwork, and workplace effectiveness.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+    <div *ngIf="activeTab === 'consulting'">
+       <!-- Heading -->
+  <div class="college-header text-center">
+    <h3 class="fw-bold text-primary">Consulting Services</h3>
+    <p class="text-muted">
+      Strategic consulting to solve complex business and technology challenges.
+    </p>
+  </div>
+
+  <!-- Description -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10 college-description">
+      <p>
+        Our <strong>Consulting services</strong> help organizations confidently
+        address complex business and technology challenges.
+        We provide expert guidance to improve operations, optimize systems,
+        and adopt modern digital solutions that drive sustainable growth.
+      </p>
+      <p>
+        We specialize in <strong>IT consulting, digital transformation strategy,
+        system architecture planning, process improvement,</strong>
+        and technology adoption. Our consultants assess existing workflows,
+        identify gaps, and recommend scalable solutions aligned with
+        business goals and industry standards.
+      </p>
+      <p>
+        By combining <strong>strategic insight with deep technical expertise</strong>,
+        we help organizations improve efficiency, reduce operational costs,
+        and make informed decisions. From assessment to implementation,
+        our approach ensures long-term value and measurable results.
+      </p>
+    </div>
+  </div>
+
+  <!-- Key Programs -->
+  <h5 class="fw-bold text-center text-primary mt-4 mb-3">
+    Consulting – Key Programs
+  </h5>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">📈 Digital Transformation Strategy</h6>
+          <p class="text-muted mb-0">
+            End-to-end consulting to modernize systems, adopt digital tools,
+            and enhance operational efficiency.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🧱 IT Architecture & System Optimization</h6>
+          <p class="text-muted mb-0">
+            Expert guidance on system architecture, scalability planning,
+            and technology upgrades for long-term performance.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">⚙ Process Improvement & Automation</h6>
+          <p class="text-muted mb-0">
+            Redesign and optimization of business processes using automation
+            and industry best practices to reduce costs.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🔄 Technology Adoption & Change Management</h6>
+          <p class="text-muted mb-0">
+            Structured support for smooth technology implementation with
+            minimal disruption to ongoing business operations.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+    <div *ngIf="activeTab === 'staffing'">
+      <!-- Heading -->
+  <div class="college-header text-center">
+    <h3 class="fw-bold text-primary">Staffing Solutions</h3>
+    <p class="text-muted">
+      Connecting organizations with skilled professionals through reliable recruitment services.
+    </p>
+  </div>
+
+  <!-- Description -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10 college-description">
+      <p>
+        Our <strong>Staffing services</strong> bridge the gap between
+        organizational talent requirements and skilled professionals.
+        We deliver efficient and dependable recruitment solutions
+        for permanent, contract, and project-based roles.
+      </p>
+      <p>
+        Our recruitment process includes <strong>talent sourcing,
+        technical screening, skill assessment,</strong> and cultural
+        fit evaluation to ensure high-quality placements.
+        We specialize in IT, engineering, management, and
+        emerging technology roles.
+      </p>
+      <p>
+        With a deep understanding of <strong>industry hiring trends</strong>,
+        we help organizations reduce hiring time, lower recruitment costs,
+        and build strong, future-ready teams that support long-term growth.
+      </p>
+    </div>
+  </div>
+
+  <!-- Key Programs -->
+  <h5 class="fw-bold text-center text-primary mt-4 mb-3">
+    Staffing – Key Programs
+  </h5>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🏢 Permanent & Lateral Hiring</h6>
+          <p class="text-muted mb-0">
+            Recruitment solutions for full-time roles in IT,
+            engineering, and management with a focus on quality talent.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">📋 Contract & Project-Based Staffing</h6>
+          <p class="text-muted mb-0">
+            Flexible staffing solutions for short-term and long-term
+            projects using experienced professionals.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🎓 Campus Hiring & Fresher Deployment</h6>
+          <p class="text-muted mb-0">
+            Identification and onboarding of fresh talent trained
+            as per organizational role and skill requirements.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🧪 Skill-Based Screening & Assessment</h6>
+          <p class="text-muted mb-0">
+            Comprehensive technical and behavioral evaluations
+            to ensure the right candidate for every role.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+    <div *ngIf="activeTab === 'testing'">
+      <!-- Heading -->
+  <div class="college-header text-center">
+    <h3 class="fw-bold text-primary">Software Testing Services</h3>
+    <p class="text-muted">
+      Ensuring quality, reliability, and performance across modern software applications.
+    </p>
+  </div>
+
+  <!-- Description -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10 college-description">
+      <p>
+        Our <strong>Testing services</strong> help organizations deliver
+        <strong>secure, reliable, and high-performing software applications</strong>
+        across platforms. We provide end-to-end quality assurance solutions
+        that identify defects early and ensure consistent product quality.
+      </p>
+      <p>
+        Our expertise spans <strong>manual testing, automation testing,
+        functional and regression testing, performance testing,</strong>
+        and <strong>security testing</strong>. We use industry-standard
+        tools and proven methodologies to ensure accuracy and efficiency.
+      </p>
+      <p>
+        By focusing on <strong>precision, scalability, and user experience</strong>,
+        our testing services reduce risks, improve software quality,
+        and accelerate time-to-market through close collaboration
+        with development teams.
+      </p>
+    </div>
+  </div>
+
+  <!-- Key Programs -->
+  <h5 class="fw-bold text-center text-primary mt-4 mb-3">
+    Testing – Key Programs
+  </h5>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🧪 Manual & Functional Testing</h6>
+          <p class="text-muted mb-0">
+            Validation of application functionality, usability,
+            and compliance with business requirements.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🤖 Automation Testing Frameworks</h6>
+          <p class="text-muted mb-0">
+            Design and implementation of automation frameworks
+            to increase efficiency and reduce testing cycles.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">📈 Performance & Load Testing</h6>
+          <p class="text-muted mb-0">
+            Evaluation of application stability, scalability,
+            and responsiveness under varying load conditions.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🔐 Security & Compliance Testing</h6>
+          <p class="text-muted mb-0">
+            Identification of vulnerabilities and risks to ensure
+            secure, compliant, and reliable applications.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+    <div *ngIf="activeTab === 'career'">
+       <!-- Heading -->
+  <div class="college-header text-center">
+    <h3 class="fw-bold text-primary">Career Counselling</h3>
+    <p class="text-muted">
+      Guiding students and professionals toward informed and confident career decisions.
+    </p>
+  </div>
+
+  <!-- Description -->
+  <div class="row justify-content-center">
+    <div class="col-lg-10 college-description">
+      <p>
+        Our <strong>Career Counselling services</strong> support students and professionals
+        in making informed career choices based on their
+        <strong>interests, strengths, academic background,</strong> and long-term goals.
+      </p>
+      <p>
+        We assist with <strong>career planning, skill assessment, course selection,
+        resume writing, interview preparation,</strong> and placement guidance.
+        Our counselors provide insights into current industry trends,
+        job roles, and future career opportunities.
+      </p>
+      <p>
+        Through <strong>one-on-one counselling sessions</strong> and structured guidance programs,
+        we help individuals set clear goals, overcome career challenges,
+        and achieve long-term professional success.
+      </p>
+    </div>
+  </div>
+
+  <!-- Key Programs -->
+  <h5 class="fw-bold text-center text-primary mt-4 mb-3">
+    Career Counselling – Key Programs
+  </h5>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🧭 Career Assessment & Guidance</h6>
+          <p class="text-muted mb-0">
+            Personalized evaluations to identify strengths, interests,
+            and suitable career paths based on individual profiles.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">📘 Skill Gap Analysis & Roadmaps</h6>
+          <p class="text-muted mb-0">
+            Structured learning plans to bridge skill gaps through
+            targeted training and certifications.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">📝 Resume & Interview Preparation</h6>
+          <p class="text-muted mb-0">
+            Professional support to enhance resumes,
+            communication skills, and interview confidence.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="fw-bold">🎯 Placement & Career Transition Support</h6>
+          <p class="text-muted mb-0">
+            Guidance for job readiness, career transitions,
+            and long-term professional growth planning.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>

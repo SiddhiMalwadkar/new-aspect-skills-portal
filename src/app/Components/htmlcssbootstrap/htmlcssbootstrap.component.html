@@ -1,0 +1,169 @@
+<section class="course-banner">
+  <h1>HTML, CSS & Bootstrap Professional Certification</h1>
+  <p>Build modern, responsive, and mobile-friendly websites with industry-standard UI frameworks.</p>
+
+ <button class="btn-download" onclick="window.open('/assets/pdfs/htmlcssbootstrap-syllabus.pdf')">
+    Download Syllabus
+  </button>
+
+
+<button class="btn-enquire" (click)="showForm()">
+Enquire Now
+</button>
+
+</section>
+
+<section class="container mt-5">
+  <h2 class="section-title">Course Overview</h2>
+
+  <div class="content-box">
+    <p>
+      The <strong>HTML, CSS & Bootstrap Certification Program</strong> equips learners with foundational and advanced
+      skills required to create visually appealing, mobile-responsive, and user-friendly web pages.
+      This course is designed for beginners as well as aspiring front-end developers who want to build
+      strong UI development capabilities.
+    </p>
+    <p>
+      Students start with essential concepts in HTML for structuring web content, followed by CSS styling techniques,
+      Flexbox & Grid layouts, media queries, and animations. The course then progresses to Bootstrap,
+      enabling rapid UI development using pre-built responsive components and utility classes.
+    </p>
+    <p>
+      By the end of the course, students will be capable of converting UI designs into real websites, styling them 
+      professionally, optimizing for performance, and deploying responsive layouts across devices.
+    </p>
+
+    <ul>
+      <li>Front-End Developer</li>
+      <li>UI/UX Designer Assistant</li>
+      <li>Web Designer</li>
+      <li>Junior Web Developer</li>
+    </ul>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Key Highlights</h2>
+
+  <div class="row highlight-cards">
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Responsive Layouts</h5>
+        <p>Master Flexbox, Grid & Bootstrap for mobile-friendly websites.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Hands-On Projects</h5>
+        <p>Create real landing pages, portfolios, and business websites.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="highlight-box">
+        <h5>Framework Proficiency</h5>
+        <p>Bootstrap utilities, components & customization.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Duration & Fees</h2>
+
+  <table class="table table-bordered text-center fees-table">
+    <thead>
+      <tr>
+        <th>Program</th>
+        <th>Duration</th>
+        <th>Fees</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>HTML, CSS & Bootstrap Certification</td>
+        <td>2 Months</td>
+        <td>₹ 12,000 /-</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="container my-5">
+  <h2 class="section-title">Certification & Placement</h2>
+
+  <div class="content-box">
+    <p>Students receive a recognized certificate after course completion.</p>
+    <p>Placement assistance includes:</p>
+    <ul>
+      <li>Resume & portfolio building</li>
+      <li>Mock interviews</li>
+      <li>Job referrals</li>
+      <li>Website project for portfolio</li>
+    </ul>
+  </div>
+</section>
+<section class="container my-5" \*ngIf="formVisible">
+  <h2 class="section-title">Enquiry Form</h2>
+
+  <form #enquiryForm="ngForm" (ngSubmit)="submitForm()" class="enquiry-form">
+
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" name="name"
+        [(ngModel)]="formData.name" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="tel" class="form-control" name="mobile"
+        [(ngModel)]="formData.mobile" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" name="email"
+        [(ngModel)]="formData.email" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Course Interested In</label>
+      <select class="form-select" name="course"
+        [(ngModel)]="formData.course" required>
+
+        <option value="" disabled selected>Select a course</option>
+       <option>x-Pro-Full Stack Dev with AI</option>
+<option>testPro-Automation Testing<option>
+<option>Java Full Stack-Master Diploma(6 Months)<option>
+<option>.Net Full Stack-Master Diploma(6 Months)<option>
+<option>Software Testing-Master Diploma(6 Months)<option>
+<option>P-DAC-Master Diploma(6 Months)<option>
+<option>Python Full Stack-Advanced Diploma(4 Months)<option>
+<option>Java Full Stack-Advanced Diploma(4 Months)<option>
+<option>Dot Net Full Stack-Advanced Diploma(4 Months)<option>
+<option>UI/UX Design-Diploma(2 Months)<option>
+<option>Data Science-Diploma(2 Months)<option>
+<option>PHP-Diploma(2 Months)<option>
+<option>Salesforce(2 Months)<option>
+<option>C/C++-Short Term Courses<option>
+<option>Core Java-Short Term Courses<option>
+<option>HTML/CSS/Bootstrap-Short Term Courses<option>
+<option>Angular/React-Short Term Courses<option>
+<option>PowerBI-Short Term Courses<option>
+      </select>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-primary px-4" [disabled]="!enquiryForm.valid">
+        Submit Enquiry
+      </button>
+    </div>
+  </form>
+
+  <div *ngIf="formSubmitted" class="alert alert-success mt-3 text-center">
+    Thank you! Our team will contact you shortly.
+  </div>
+</section>

@@ -1,0 +1,107 @@
+/* MAIN BANNER */
+.simple-banner {
+  background-color: #0A2A4A; /* professional dark blue */
+  height: 180px;           /* adjust size */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  h1 {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+}
+
+/* DOWNLOAD & ENQUIRE BUTTONS */
+.btn-download {
+  background-color: #ffc107;
+  color: #000;
+  border-radius: 30px;
+  padding: 10px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-download:hover {
+  background-color: #e0a800;
+}
+
+.btn-enquire {
+  background-color: #0056b3;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+  margin-left: 15px;
+}
+
+.btn-enquire:hover {
+  background-color: #00408a;
+}
+
+/* SECTIONS STYLING */
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #003366;
+  margin-top: 50px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.content-box {
+  background: #ffffff;
+  padding: 25px;
+  border-left: 4px solid #0056b3;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* TABLE STYLING */
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.course-table th,
+.course-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.course-table th {
+  background-color: #003366;
+  color: white;
+}
+
+.course-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+// Enquiry Form Styles
+.enquiry-box {
+  border-left: 5px solid #003366;
+  border-radius: 8px;
+  background: #f8fbff;
+}
+
+.btn-enquiry-submit {
+  background: #003366;
+  color: white;
+  padding: 10px 35px;
+  border-radius: 25px;
+  font-weight: 600;
+
+  &:hover {
+    background: #02294a;
+  }
+}

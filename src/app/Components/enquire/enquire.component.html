@@ -1,0 +1,167 @@
+<!-- HERO SECTION -->
+<section class="enquire-hero text-center py-5">
+  <div class="container">
+    <h1 class="fw-bold">Enquire Now</h1>
+    <p class="lead mt-2">
+      Get detailed information about courses, batches, fees and placement
+      assistance from our expert counselors.
+    </p>
+  </div>
+</section>
+
+<!-- ENQUIRY FORM SECTION -->
+<section class="enquire-form-section py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+
+      <div class="col-lg-8">
+        <div class="card enquire-card shadow-sm">
+          <div class="card-body p-4">
+
+            <h4 class="fw-bold text-center mb-4 text-primary">
+              Book a Free Counseling Session
+            </h4>
+
+            <form [formGroup]="enquiryForm" (ngSubmit)="onSubmit()">
+
+              <!-- SUCCESS MESSAGE -->
+              <div *ngIf="submitted" class="alert alert-success text-center">
+                ✅ Your enquiry has been submitted successfully.
+                Our team will contact you shortly.
+              </div>
+
+              <div class="row g-3">
+
+                <div class="col-md-6">
+                  <label class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    formControlName="name"
+                    placeholder="Enter your name">
+                </div>
+
+                <div class="col-md-6">
+  <label class="form-label">Email Address</label>
+  <input
+    type="email"
+    class="form-control"
+    formControlName="email"
+    placeholder="Enter your email"
+    [class.is-invalid]="enquiryForm.get('email')?.invalid && enquiryForm.get('email')?.touched">
+
+  <!-- Invalid email -->
+  <div class="invalid-feedback"
+       *ngIf="enquiryForm.get('email')?.errors?.['email']">
+    ❌ Please enter a valid email address
+  </div>
+
+  <!-- Required -->
+  <div class="invalid-feedback"
+       *ngIf="enquiryForm.get('email')?.errors?.['required']">
+    ❌ Email is required
+  </div>
+</div>
+
+
+                <div class="col-md-6">
+                  <label class="form-label">Mobile Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    formControlName="mobile"
+                    placeholder="Enter mobile number">
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Interested Course</label>
+                  <select class="form-select" formControlName="course">
+                    <option value="">Select course</option>
+                    <option>x-Pro-Full Stack Dev with AI</option>
+<option>testPro-Automation Testing<option>
+<option>Java Full Stack-Master Diploma(6 Months)<option>
+<option>.Net Full Stack-Master Diploma(6 Months)<option>
+<option>Software Testing-Master Diploma(6 Months)<option>
+<option>P-DAC-Master Diploma(6 Months)<option>
+<option>Python Full Stack-Advanced Diploma(4 Months)<option>
+<option>Java Full Stack-Advanced Diploma(4 Months)<option>
+<option>Dot Net Full Stack-Advanced Diploma(4 Months)<option>
+<option>UI/UX Design-Diploma(2 Months)<option>
+<option>Data Science-Diploma(2 Months)<option>
+<option>PHP-Diploma(2 Months)<option>
+<option>Salesforce(2 Months)<option>
+<option>C/C++-Short Term Courses<option>
+<option>Core Java-Short Term Courses<option>
+<option>HTML/CSS/Bootstrap-Short Term Courses<option>
+<option>Angular/React-Short Term Courses<option>
+<option>PowerBI-Short Term Courses<option>
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Mode of Training</label>
+                  <select class="form-select" formControlName="mode">
+                    <option value="">Select mode</option>
+                    <option>Online</option>
+                    <option>Classroom</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Preferred Batch</label>
+                  <select class="form-select" formControlName="batch">
+                    <option value="">Select batch</option>
+                    <option>Weekday</option>
+                    <option>Weekend</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Message (Optional)</label>
+                  <textarea
+                    class="form-control"
+                    rows="3"
+                    formControlName="message"
+                    placeholder="Any specific requirement or query"></textarea>
+                </div>
+
+                <div class="col-12 text-center mt-4">
+                  <button
+                    type="submit"
+                    class="btn btn-warning px-5 py-2 fw-semibold"
+                    [disabled]="enquiryForm.invalid">
+                    Submit Enquiry
+                  </button>
+                </div>
+
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST SECTION -->
+<section class="enquire-trust py-4">
+  <div class="container">
+    <div class="row text-center">
+
+      <div class="col-md-4">
+        <p class="fw-semibold">✔ Industry-Oriented Curriculum</p>
+      </div>
+
+      <div class="col-md-4">
+        <p class="fw-semibold">✔ Corporate Trainers</p>
+      </div>
+
+      <div class="col-md-4">
+        <p class="fw-semibold">✔ Placement Assistance</p>
+      </div>
+
+    </div>
+  </div>
+</section>

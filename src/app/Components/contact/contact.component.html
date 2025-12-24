@@ -1,0 +1,121 @@
+<section class="contact-page py-5">
+  <div class="container">
+
+    <!-- Page Header -->
+    <div class="text-center mb-5">
+      <h1 class="fw-bold text-primary">Contact Us</h1>
+      <p class="text-muted">
+        Have a question or need support? We’re here to help.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Contact Info -->
+      <div class="col-lg-4">
+        <div class="contact-card">
+          <h5>📍 Address</h5>
+          <p>Aspect Skills, Warje<br>Pune, Maharashtra, India</p>
+        </div>
+
+        <div class="contact-card">
+          <h5>📞 Phone</h5>
+          <p>+91 89830-12051/52</p>
+        </div>
+
+        <div class="contact-card">
+          <h5>📧 Email</h5>
+          <p>info&#64;aspectskills.com</p>
+        </div>
+      </div>
+      
+
+      <!-- Contact Form -->
+      <div class="col-lg-8">
+        <div class="form-card">
+
+          <!-- Success Message -->
+          <div *ngIf="submitted" class="alert alert-success">
+            ✅ Thank you for contacting Aspect Skills. Our team will respond shortly.
+          </div>
+
+          <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" *ngIf="!submitted">
+
+            <!-- Name -->
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control"
+                     formControlName="name"
+                     [class.is-invalid]="contactForm.get('name')?.invalid && contactForm.get('name')?.touched">
+
+              <div class="invalid-feedback">
+                ❌ Full name is required
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control"
+                     formControlName="email"
+                     [class.is-invalid]="contactForm.get('email')?.invalid && contactForm.get('email')?.touched">
+
+              <div class="invalid-feedback"
+                   *ngIf="contactForm.get('email')?.errors?.['required']">
+                ❌ Email is required
+              </div>
+
+              <div class="invalid-feedback"
+                   *ngIf="contactForm.get('email')?.errors?.['email']">
+                ❌ Please enter a valid email address
+              </div>
+            </div>
+
+            <!-- Subject -->
+            <div class="mb-3">
+              <label class="form-label">Subject</label>
+              <input type="text" class="form-control"
+                     formControlName="subject"
+                     [class.is-invalid]="contactForm.get('subject')?.invalid && contactForm.get('subject')?.touched">
+
+              <div class="invalid-feedback">
+                ❌ Subject is required
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea rows="4" class="form-control"
+                        formControlName="message"
+                        [class.is-invalid]="contactForm.get('message')?.invalid && contactForm.get('message')?.touched"></textarea>
+
+              <div class="invalid-feedback">
+                ❌ Message is required
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <button class="btn btn-primary px-4"
+                    type="submit"
+                    [disabled]="contactForm.invalid">
+              Send Message
+            </button>
+
+          </form>
+        </div>
+      </div>
+      <div class="container">
+
+    <!-- MAP -->
+    <div class="row mb-4">
+      <div class="col-12">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.3639396142333!2d73.79999487502324!3d18.484612170047317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bebe31fb3677%3A0x3c5967a509179e3e!2sWarje%2C%20Pune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000"
+          width="100%" height="350" allowfullscreen loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    </div>
+  </div>

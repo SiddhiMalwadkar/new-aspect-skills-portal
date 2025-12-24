@@ -1,0 +1,47 @@
+.placements-wrapper {
+  background: #f9fbfd;
+}
+
+/* Tabs container */
+.placements-tabs {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 14px;
+  gap: 8px;
+}
+
+/* Tab buttons */
+.placements-tabs .nav-link {
+  border-radius: 30px;
+  padding: 10px 24px;
+  font-weight: 600;
+  color: #003366;
+  background: #eef4ff;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.placements-tabs .nav-link:hover {
+  background: #dce8ff;
+  transform: translateY(-2px);
+}
+
+/* Active tab */
+.placements-tabs .nav-link.active {
+  background: linear-gradient(135deg, #0d6efd, #003366);
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(13, 110, 253, 0.35);
+}
+
+/* Content box */
+.placements-content {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  border-left: 6px solid #0d6efd;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+.card {
+  background-color: var(--card);
+  color: var(--text);
+}

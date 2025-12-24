@@ -1,0 +1,57 @@
+.footer-bg {
+  background: linear-gradient(180deg, #022a55, #001f3f);
+  width: 100%;
+}
+
+.footer-line-under {
+  width: 45px;
+  height: 3px;
+  background-color: #00aaff;
+}
+
+.footer-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 6px;
+}
+
+.copyright-line {
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.footer-bg {
+  width: 100%;
+  display: block;
+}
+.footer-list a {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.footer-list a:hover {
+  text-decoration: underline;
+}
+.footer-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer-list li {
+  margin-bottom: 8px;
+}
+
+.footer-list a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-list a:hover {
+  color: #ffc107;   /* matches Enquire Now button */
+  text-decoration: underline;
+}

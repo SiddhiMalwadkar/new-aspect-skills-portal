@@ -1,0 +1,140 @@
+<div class="header-banner-wrapper">
+
+  <!-- TOP HEADER -->
+  <div class="top-header">
+    <div>
+      <span style="font-size: 22px;">☎️</span> 89830-12051/52 &nbsp;&nbsp;
+      <span style="font-size: 22px;">📧</span> info&#64;aspectskills.com
+    </div>
+
+    <div class="d-flex align-items-center gap-3">
+      <a href="https://www.linkedin.com/company/aspect-skills/" target="_blank">
+        <i class="fa-brands fa-linkedin linkedin-nav-icon"></i>
+      </a>
+      <a routerLink="/enquire" class="btn btn-warning fw-bold px-4">
+        Enquire Now
+      </a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid px-5">
+
+      <!-- LOGO -->
+      <a class="navbar-brand" routerLink="/home">
+        <img src="assets/logo1.jpeg" alt="Logo" style="height: 110px;">
+      </a>
+
+      <button class="navbar-toggler text-white" type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+
+          <!-- HOME -->
+          <li class="nav-item px-4">
+            <a class="nav-link text-white fw-semibold" routerLink="/home">Home</a>
+          </li>
+
+          <li class="nav-item dropdown px-4 position-static">
+  <a
+    class="nav-link dropdown-toggle text-white fw-semibold"
+    href="javascript:void(0)"
+    role="button"
+    data-bs-toggle="dropdown"
+    aria-expanded="false"
+  >
+    Courses
+  </a>
+
+  <div class="dropdown-menu mega-dropdown shadow-lg">
+    <div class="container py-4">
+      <div class="row">
+
+        <!-- COLUMN 1 -->
+        <div class="col-md-4">
+          <h6 class="mega-title">100% Job Assurance</h6>
+          <a class="mega-link" routerLink="/xpro">xPro - Full Stack Dev with AI</a>
+          <a class="mega-link" routerLink="/testpro">testPro - Automation Testing</a>
+
+          <h6 class="mega-title mt-4">Master Diploma (6 Months)</h6>
+          <a class="mega-link" routerLink="/masterjavafullstack">Java Full Stack</a>
+          <a class="mega-link" routerLink="/masterdotnetfullstack">.Net Full Stack</a>
+          <a class="mega-link" routerLink="/softwaretesting">Software Testing</a>
+          <a class="mega-link" routerLink="/pdac">P-DAC</a>
+        </div>
+
+        <!-- COLUMN 2 -->
+        <div class="col-md-4">
+          <h6 class="mega-title">Advanced Diploma (4 Months)</h6>
+          <a class="mega-link" routerLink="/pythonfullstack">Python Full Stack</a>
+          <a class="mega-link" routerLink="/javafullstack">Java Full Stack</a>
+          <a class="mega-link" routerLink="/dotnet">Dot Net Full Stack</a>
+
+          <h6 class="mega-title mt-4">Diploma (2 Months)</h6>
+          <a class="mega-link" routerLink="/uiuxdesign">UI / UX Design</a>
+          <a class="mega-link" routerLink="/datascience">Data Science</a>
+          <a class="mega-link" routerLink="/php">PHP</a>
+          <a class="mega-link" routerLink="/salesforce">Salesforce</a>
+        </div>
+
+        <!-- COLUMN 3 -->
+        <div class="col-md-4">
+          <h6 class="mega-title">Short Term Courses</h6>
+          <a class="mega-link" routerLink="/cc">C / C++</a>
+          <a class="mega-link" routerLink="/corejava">Core Java</a>
+          <a class="mega-link" routerLink="/htmlcssbootstrap">HTML / CSS / Bootstrap</a>
+          <a class="mega-link" routerLink="/angularreact">Angular / React</a>
+          <a class="mega-link" routerLink="/powerbi">Power BI</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</li>
+
+          <!-- SERVICES -->
+       <li class="nav-item px-4">
+  <a class="nav-link text-white fw-semibold" routerLink="/service">Services</a>
+</li>
+          <!-- PLACEMENTS -->
+          <li class="nav-item dropdown px-4">
+  <a
+    class="nav-link dropdown-toggle text-white fw-semibold"
+    href="javascript:void(0)"
+    data-bs-toggle="dropdown"
+  >
+    Placements
+  </a>
+  <ul class="dropdown-menu shadow">
+    <li><a class="dropdown-item" routerLink="/placements/overview">Overview</a></li>
+    <li><a class="dropdown-item" routerLink="/placements/fec">FEC</a></li>
+    <li><a class="dropdown-item" routerLink="/placements/our-clients">Our Clients</a></li>
+  </ul>
+</li>
+
+          <!-- ABOUT -->
+         <li class="nav-item px-4">
+  <a class="nav-link text-white fw-semibold" routerLink="/about">About Us</a>
+</li>
+
+
+
+          <!-- CONTACT -->
+          <li class="nav-item px-4">
+  <a class="nav-link text-white fw-semibold" routerLink="/contact">Contact Us</a>
+</li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+</div>
+
+<!-- ROUTER CONTENT -->
+<router-outlet></router-outlet>
+<app-footer></app-footer>
